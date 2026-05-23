@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>House Price Prediction</title>
+</head>
+
+<body>
+
+    <h1>House Price Prediction</h1>
+
+    <form action="/predict" method="post">
+
+        <input type="text" name="bedrooms" placeholder="Bedrooms">
+
+        <br><br>
+
+        <input type="text" name="bathrooms" placeholder="Bathrooms">
+
+        <br><br>
+
+        <input type="text" name="sqft" placeholder="Square Feet">
+
+        <br><br>
+
+        <button type="submit">
+            Predict
+        </button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+
+</html>
